@@ -1,0 +1,5 @@
+{
+  "name": "Sistem Rapor Digital (SiRaDi)",
+  "description": "A comprehensive digital report card system for schools featuring specialized dashboards for admins, teachers, and students with Excel import/export and PDF generation.",
+  "requestFramePermissions": []
+}
